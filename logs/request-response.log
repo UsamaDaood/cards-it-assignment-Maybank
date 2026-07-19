@@ -1,0 +1,46 @@
+2026-07-19 11:57:58.182 - [d7d74e1f] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "65326933036757",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-26",
+  "creditLimit": 0,
+  "currency": "XOX"
+}
+2026-07-19 11:57:58.184 - [d7d74e1f] <<< RESPONSE | Status: 201 | Duration: 388ms | Body: {"success":true,"message":"Card created successfully","data":{"id":2,"cardNumber":"65326933036757","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-26","creditLimit":0,"currency":"XOX","createdDate":"2026-07-19T11:57:58.11372","updatedDate":"2026-07-19T11:57:58.113746"},"timestamp":"2026-07-19T11:57:58.176357"}
+2026-07-19 11:58:09.464 - [0304d3dc] >>> REQUEST  | GET /api/v1/cards/2 | Query: null | Content-Type: null | Body: 
+2026-07-19 11:58:09.464 - [0304d3dc] <<< RESPONSE | Status: 200 | Duration: 38ms | Body: {"success":true,"message":"Card retrieved successfully","data":{"id":2,"cardNumber":"65326933036757","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-26","creditLimit":0.00,"currency":"XOX","createdDate":"2026-07-19T11:57:58.11372","updatedDate":"2026-07-19T11:57:58.113746"},"timestamp":"2026-07-19T11:58:09.462187"}
+2026-07-19 11:58:19.700 - [8d718efe] >>> REQUEST  | DELETE /api/v1/cards/2 | Query: null | Content-Type: null | Body: 
+2026-07-19 11:58:19.700 - [8d718efe] <<< RESPONSE | Status: 200 | Duration: 22ms | Body: {"success":true,"message":"Card deleted successfully","timestamp":"2026-07-19T11:58:19.699369"}
+2026-07-19 11:59:55.052 - [1758717a] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "2397238536395133461",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-29",
+  "creditLimit": 0,
+  "currency": "AXZ"
+}
+2026-07-19 11:59:55.052 - [1758717a] <<< RESPONSE | Status: 201 | Duration: 387ms | Body: {"success":true,"message":"Card created successfully","data":{"id":3,"cardNumber":"2397238536395133461","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-29","creditLimit":0,"currency":"AXZ","createdDate":"2026-07-19T11:59:54.967854","updatedDate":"2026-07-19T11:59:54.967881"},"timestamp":"2026-07-19T11:59:55.012768"}
+2026-07-19 12:00:56.045 - [3b288c3b] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "2397238536395133461",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-29",
+  "creditLimit": 0,
+  "currency": "AXZ"
+}
+2026-07-19 12:00:56.045 - [3b288c3b] <<< RESPONSE | Status: 409 | Duration: 322ms | Body: {"success":false,"message":"Card number already exists: 2397238536395133461","timestamp":"2026-07-19T12:00:56.016264"}
+2026-07-19 12:01:22.029 - [f870859e] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "4578969799853",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-29",
+  "creditLimit": 0,
+  "currency": "NIL"
+}
+2026-07-19 12:01:22.030 - [f870859e] <<< RESPONSE | Status: 201 | Duration: 92ms | Body: {"success":true,"message":"Card created successfully","data":{"id":4,"cardNumber":"4578969799853","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-29","creditLimit":0,"currency":"NIL","createdDate":"2026-07-19T12:01:21.962529","updatedDate":"2026-07-19T12:01:21.962548"},"timestamp":"2026-07-19T12:01:22.013859"}
+2026-07-19 12:01:35.426 - [faebb161] >>> REQUEST  | GET /api/v1/cards/3 | Query: null | Content-Type: null | Body: 
+2026-07-19 12:01:35.427 - [faebb161] <<< RESPONSE | Status: 200 | Duration: 29ms | Body: {"success":true,"message":"Card retrieved successfully","data":{"id":3,"cardNumber":"2397238536395133461","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-29","creditLimit":0.00,"currency":"AXZ","createdDate":"2026-07-19T11:59:54.967854","updatedDate":"2026-07-19T11:59:54.967881"},"timestamp":"2026-07-19T12:01:35.425485"}

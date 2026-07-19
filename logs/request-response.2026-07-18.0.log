@@ -1,0 +1,46 @@
+2026-07-18 21:37:57.934 - [32c60005] >>> REQUEST  | GET /api/v1/cards/2 | Query: null | Content-Type: null | Body: 
+2026-07-18 21:37:57.934 - [32c60005] <<< RESPONSE | Status: 404 | Duration: 61ms | Body: {"success":false,"message":"Card not found with id: 2","timestamp":"2026-07-18T21:37:57.932174"}
+2026-07-18 21:38:18.246 - [3d20c202] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "497032743256903019",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-18",
+  "creditLimit": 0,
+  "currency": "YSH"
+}
+2026-07-18 21:38:18.246 - [3d20c202] <<< RESPONSE | Status: 400 | Duration: 56ms | Body: {"success":false,"message":"Validation failed","data":{"expiryDate":"expiryDate must be in the future"},"timestamp":"2026-07-18T21:38:18.245142"}
+2026-07-18 21:38:20.147 - [ad464eb5] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "497032743256903019",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-18",
+  "creditLimit": 0,
+  "currency": "YSH"
+}
+2026-07-18 21:38:20.148 - [ad464eb5] <<< RESPONSE | Status: 400 | Duration: 2ms | Body: {"success":false,"message":"Validation failed","data":{"expiryDate":"expiryDate must be in the future"},"timestamp":"2026-07-18T21:38:20.147425"}
+2026-07-18 21:38:21.058 - [6c8bec2d] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "497032743256903019",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-18",
+  "creditLimit": 0,
+  "currency": "YSH"
+}
+2026-07-18 21:38:21.059 - [6c8bec2d] <<< RESPONSE | Status: 400 | Duration: 2ms | Body: {"success":false,"message":"Validation failed","data":{"expiryDate":"expiryDate must be in the future"},"timestamp":"2026-07-18T21:38:21.058395"}
+2026-07-18 21:38:52.422 - [e360e2f7] >>> REQUEST  | POST /api/v1/cards | Query: null | Content-Type: application/json | Body: {
+  "cardNumber": "497032743256903019",
+  "cardHolderName": "string",
+  "cardType": "DEBIT",
+  "cardStatus": "ACTIVE",
+  "expiryDate": "2026-07-20",
+  "creditLimit": 0,
+  "currency": "YSH"
+}
+2026-07-18 21:38:52.422 - [e360e2f7] <<< RESPONSE | Status: 201 | Duration: 127ms | Body: {"success":true,"message":"Card created successfully","data":{"id":1,"cardNumber":"497032743256903019","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-20","creditLimit":0,"currency":"YSH","createdDate":"2026-07-18T21:38:52.383298","updatedDate":"2026-07-18T21:38:52.383314"},"timestamp":"2026-07-18T21:38:52.419139"}
+2026-07-18 22:10:53.862 - [984f262d] >>> REQUEST  | GET /api/v1/cards/3/currency-info | Query: null | Content-Type: null | Body: 
+2026-07-18 22:10:53.862 - [984f262d] <<< RESPONSE | Status: 404 | Duration: 5ms | Body: {"success":false,"message":"Card not found with id: 3","timestamp":"2026-07-18T22:10:53.861633"}
+2026-07-18 22:10:57.440 - [21b6f733] >>> REQUEST  | GET /api/v1/cards/1/currency-info | Query: null | Content-Type: null | Body: 
+2026-07-18 22:10:57.440 - [21b6f733] <<< RESPONSE | Status: 200 | Duration: 649ms | Body: {"success":true,"message":"Currency info retrieved via nested API call","data":{"card":{"id":1,"cardNumber":"497032743256903019","cardHolderName":"string","cardType":"DEBIT","cardStatus":"ACTIVE","expiryDate":"2026-07-20","creditLimit":0.00,"currency":"YSH","createdDate":"2026-07-18T21:38:52.383298","updatedDate":"2026-07-18T21:38:52.383314"},"baseCurrency":"YSH","exchangeRates":{},"rateProvider":"open.er-api.com"},"timestamp":"2026-07-18T22:10:57.438053"}

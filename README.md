@@ -9,8 +9,9 @@ pagination, and a nested 3rd-party API call.
 
 ## 🎥 Demo Video
 
-See [`Swagger-Demo/Card-info-demo.mov`](./Swagger-Demo/Card-info-demo.mov) for
-a walkthrough of the API in action via Swagger UI — creating, updating,
+## 🎥 Demo Video
+
+<a href="https://drive.google.com/file/d/1LIFIo6blFdO_E68mQY9K5xDaLaAGwZCE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch the demo video</a> — a walkthrough of the API in action via Swagger UI — creating, updating,
 paginating, and fetching a card's live currency info via the nested 3rd-party
 API call, plus a look at the request/response log file updating in real time.
 
